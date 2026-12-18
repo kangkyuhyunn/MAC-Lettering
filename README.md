@@ -6,6 +6,8 @@ Much like getting a lettering tattoo, you can place any text you’d like, exact
 
 It doesn’t have any special, complex functions; I simply created it because I wanted to be able to see—at any time—the phrases that give me strength whenever I’m going through a difficult period.
 
-I tend to overthink things, so I’ve displayed "Don't Overthink" [as a reminder].
+I tend to overthink things, so I’ve displayed "Don't Overthink"
+
+![Sample shot](sample%20shot2.png)
 
 Thank You!
